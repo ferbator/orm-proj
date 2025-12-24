@@ -63,9 +63,9 @@ DB_PASSWORD=postgres
 ## Разворачивание с Docker
 
 ```bash
-git clone ---
+git clone https://github.com/ferbator/orm-proj.git
 cd orm-proj
-mvn clean install -P dev -DskipTests
+./gradlew build -x test
 docker-compose up -d
 ```
 
